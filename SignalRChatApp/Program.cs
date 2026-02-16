@@ -7,6 +7,8 @@ builder.Services.AddRazorPages();
 builder.Services.AddSignalR();
 builder.Services.AddControllersWithViews();
 builder.Services.AddAntiforgery(o => o.HeaderName = "XSRF-TOKEN");
+builder.WebHost.UseUrls("http://0.0.0.0:5248"); // Listen on all network interfaces
+
 
 var app = builder.Build();
 
